@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Secure Task App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Secure Task App</h1>
+
+    <div class="card">
+      <h2>Register</h2>
+      <input id="rname" placeholder="Name" />
+      <input id="remail" type="email" placeholder="Email" />
+      <input id="rpass" type="password" placeholder="Password" />
+      <button onclick="register()">Register</button>
+      <p id="regMsg"></p>
+    </div>
+
+    <div class="card">
+      <h2>Login</h2>
+      <input id="email" type="email" placeholder="Email" />
+      <input id="password" type="password" placeholder="Password" />
+      <button onclick="login()">Login</button>
+      <p id="loginMsg"></p>
+    </div>
+
+    <div class="card">
+      <h2>Create Task</h2>
+      <input id="title" placeholder="Task title" />
+      <input id="desc" placeholder="Task description" />
+      <button onclick="createTask()">Create</button>
+      <p id="taskMsg"></p>
+    </div>
+
+    <div class="card">
+      <h2>My Tasks</h2>
+      <button onclick="loadTasks()">Refresh</button>
+      <ul id="taskList"></ul>
+    </div>
+
+    <button class="logout" onclick="logout()">Logout</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
